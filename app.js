@@ -1,12 +1,14 @@
 const btnSalvar = document.querySelector('.button button');
-const inputFoto = document.querySelector('#foto-perfil');
 const inputs = document.querySelectorAll('input');
+const img = document.querySelector('.img')
+const foto = document.querySelector('#foto-perfil')
+const cancelar = document.querySelector('#cancelar')
 
-btnSalvar.onclick = function() {
+btnSalvar.onclick = function () {
     let erro = false;
 
     inputs.forEach(input => {
-        if (input.value == "") {
+        if (input.value === "") {
             input.classList.add('erro-input');
             erro = true;
         } else {
@@ -17,13 +19,13 @@ btnSalvar.onclick = function() {
     if (!erro) {
         const leitor = new FileReader();
 
-        leitor.onload = function(perfil) {
+        leitor.onload = function (perfil) {
 
-            const modelo = document.querySelector('#modelo-perfil');
+            const modelo = document.querySelector('.modelo');
             const novoPerfil = modelo.cloneNode(true);
-            
+
             novoPerfil.style.display = "flex";
-            novoPerfil.id = ""; 
+            novoPerfil.id = "";
             novoPerfil.querySelector('.foto-vazia').src = perfil.target.result;
             novoPerfil.querySelector('.foto-vazia').style.display = "block";
             novoPerfil.querySelector('.res-nome').innerText = "Nome: " + inputs[1].value;
@@ -39,4 +41,20 @@ btnSalvar.onclick = function() {
         leitor.readAsDataURL(inputFoto.files[0]);
     }
 };
+
+btnSalvar.addEventListener('click', () => {
+    if (foto.value === "") {
+        img.classList.add('erro-borda');
+    } else {
+        img.classList.remove('erro-borda')
+    }
+})
+
+cancelar.addEventListener('click', () => {
+    inputs.forEach(vazio => {
+        vazio.value = ""
+    })
+})
+
+
 

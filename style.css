@@ -1,11 +1,11 @@
-*{
+* {
     border: 0;
     margin: 0;
     box-sizing: border-box;
     font-family: "Roboto";
 }
 
-.container{
+.container {
     width: 100vw;
     height: 100vh;
     display: flex;
@@ -14,7 +14,7 @@
     gap: 30px;
 }
 
-.tela{
+.tela {
     height: 60%;
     width: 22vw;
     display: flex;
@@ -25,40 +25,40 @@
     padding: 15px;
 }
 
-#header{
+#header {
     display: flex;
     justify-content: center;
     width: 90%;
     height: 5%;
 }
 
-#header p{
+#header p {
     font-size: 1.5rem;
     font-weight: 700;
 }
 
-.espaço_img{
+.espaço_img {
     width: 90%;
     height: 40%;
     display: flex;
     justify-content: center;
     align-items: center;
-    flex-direction: column; 
+    flex-direction: column;
     gap: 4px;
 }
 
-.espaço_img{
+.espaço_img {
     font-size: medium;
     color: rgb(66, 101, 255);
 }
 
 
-#tipo{
+#tipo {
     font-size: small;
     color: rgb(104, 104, 104);
 }
 
-.img{
+.img {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -67,25 +67,26 @@
     border: 2px dashed rgb(190, 190, 190);
     border-radius: 100px;
 }
-#foto-perfil{
+
+#foto-perfil {
     opacity: 0;
     position: absolute;
 }
 
-.click_img{
+.click_img {
     color: rgb(190, 190, 190);
     font-size: 2rem;
 }
 
 
-.inputs{
+.inputs {
     width: 90%;
     height: 55%;
     display: flex;
     flex-direction: column;
 }
 
-.nome{
+.nome {
     width: 100%;
     height: 20%;
     display: flex;
@@ -94,7 +95,9 @@
     gap: 5px;
 }
 
-.nome input, .data input, .prof input{
+.nome input,
+.data input,
+.prof input {
     width: 100%;
     height: 70%;
     border: 1px solid rgb(190, 190, 190);
@@ -102,23 +105,22 @@
     padding: 10px;
 }
 
-input:focus{
+input:focus {
     border: 2px solid rgb(32, 131, 245);
     outline: none;
 }
 
 .erro-input {
-    border: 2px solid red !important;
+    border: 1px solid red !important;
 }
 
-.msg-erro {
-    color: red;
-    font-size: 10px;
-    margin-top: -5px;
-    margin-bottom: 5px;
+.erro-borda {
+    border: 2px dashed red !important;
 }
 
-.data{
+
+
+.data {
     width: 100%;
     height: 20%;
     display: flex;
@@ -127,7 +129,7 @@ input:focus{
     gap: 5px;
 }
 
-.prof{
+.prof {
     width: 100%;
     height: 20%;
     display: flex;
@@ -136,7 +138,7 @@ input:focus{
     gap: 5px;
 }
 
-.button{
+.button {
     width: 100%;
     height: 20%;
     display: flex;
@@ -144,7 +146,7 @@ input:focus{
     justify-content: center;
 }
 
-.button button{
+.button button {
     width: 100%;
     height: 70%;
     border-radius: 5px;
@@ -152,7 +154,7 @@ input:focus{
     color: white;
 }
 
-.footer{
+.footer {
     width: 100%;
     height: 20%;
     display: flex;
@@ -161,9 +163,26 @@ input:focus{
     gap: 5px;
 }
 
-.footer button{
+.footer button {
     width: 30%;
     height: 45%;
     background-color: rgb(192, 191, 191);
     border-radius: 3px;
+}
+
+.foto-vazia {
+    width: 100%;
+    height: 100%;
+    border-radius: 100px;
+    object-fit: cover;
+    display: none;
+}
+
+#lista-perfis {
+    display: flex;
+    gap: 20px;
+}
+
+.modelo{
+    display: none;
 }
