@@ -24,7 +24,7 @@ btnSalvar.onclick = function () {
             const modelo = document.querySelector('.modelo');
             const novoPerfil = modelo.cloneNode(true);
 
-            novoPerfil.style.display = "flex";
+            novoPerfil.style.display = "block";
             novoPerfil.id = "";
             novoPerfil.querySelector('.foto-vazia').src = perfil.target.result;
             novoPerfil.querySelector('.foto-vazia').style.display = "block";
@@ -35,10 +35,10 @@ btnSalvar.onclick = function () {
             document.querySelector('#lista-perfis').appendChild(novoPerfil);
 
             inputs.forEach(i => i.value = "");
-            inputFoto.value = "";
+            foto.value = "";
         };
 
-        leitor.readAsDataURL(inputFoto.files[0]);
+        leitor.readAsDataURL(foto.files[0]);
     }
 };
 
