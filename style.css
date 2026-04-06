@@ -1,0 +1,169 @@
+*{
+    border: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Roboto";
+}
+
+.container{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.tela{
+    height: 60%;
+    width: 22vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 1px 2px 15px 2px rgb(175, 175, 175);
+    border-radius: 10px;
+    padding: 15px;
+}
+
+#header{
+    display: flex;
+    justify-content: center;
+    width: 90%;
+    height: 5%;
+}
+
+#header p{
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.espaço_img{
+    width: 90%;
+    height: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column; 
+    gap: 4px;
+}
+
+.espaço_img{
+    font-size: medium;
+    color: rgb(66, 101, 255);
+}
+
+
+#tipo{
+    font-size: small;
+    color: rgb(104, 104, 104);
+}
+
+.img{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100px;
+    height: 100px;
+    border: 2px dashed rgb(190, 190, 190);
+    border-radius: 100px;
+}
+#foto-perfil{
+    opacity: 0;
+    position: absolute;
+}
+
+.click_img{
+    color: rgb(190, 190, 190);
+    font-size: 2rem;
+}
+
+
+.inputs{
+    width: 90%;
+    height: 55%;
+    display: flex;
+    flex-direction: column;
+}
+
+.nome{
+    width: 100%;
+    height: 20%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+}
+
+.nome input, .data input, .prof input{
+    width: 100%;
+    height: 70%;
+    border: 1px solid rgb(190, 190, 190);
+    border-radius: 5px;
+    padding: 10px;
+}
+
+input:focus{
+    border: 2px solid rgb(32, 131, 245);
+    outline: none;
+}
+
+.erro-input {
+    border: 2px solid red !important;
+}
+
+.msg-erro {
+    color: red;
+    font-size: 10px;
+    margin-top: -5px;
+    margin-bottom: 5px;
+}
+
+.data{
+    width: 100%;
+    height: 20%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+}
+
+.prof{
+    width: 100%;
+    height: 20%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+}
+
+.button{
+    width: 100%;
+    height: 20%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.button button{
+    width: 100%;
+    height: 70%;
+    border-radius: 5px;
+    background-color: rgb(32, 131, 245);
+    color: white;
+}
+
+.footer{
+    width: 100%;
+    height: 20%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+}
+
+.footer button{
+    width: 30%;
+    height: 45%;
+    background-color: rgb(192, 191, 191);
+    border-radius: 3px;
+}
