@@ -2,34 +2,43 @@
     border: 0;
     margin: 0;
     box-sizing: border-box;
-    font-family: "Roboto";
+    font-family: "Roboto", sans-serif;
 }
 
 .container {
-    width: 100vw;
-    height: 100vh;
+    width: 100%;
+    min-height: 100vh;
     display: flex;
-    align-items: center;
     justify-content: center;
+    align-items: center;
     gap: 30px;
+    padding: 20px;
+    flex-wrap: wrap;
 }
 
-.tela {
-    height: 60%;
-    width: 22vw;
+.tela,
+.modelo {
+    width: 100%;
+    max-width: 400px;
+    min-height: 600px;
     display: flex;
     flex-direction: column;
     align-items: center;
     box-shadow: 1px 2px 15px 2px rgb(175, 175, 175);
     border-radius: 10px;
     padding: 15px;
+    background: white;
+}
+
+.modelo {
+    display: none;
 }
 
 #header {
     display: flex;
     justify-content: center;
     width: 90%;
-    height: 5%;
+    margin-bottom: 20px;
 }
 
 #header p {
@@ -39,19 +48,14 @@
 
 .espaço_img {
     width: 90%;
-    height: 40%;
     display: flex;
     justify-content: center;
     align-items: center;
     flex-direction: column;
     gap: 4px;
-}
-
-.espaço_img {
-    font-size: medium;
+    margin-bottom: 20px;
     color: rgb(66, 101, 255);
 }
-
 
 #tipo {
     font-size: small;
@@ -62,10 +66,10 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 100px;
-    height: 100px;
+    width: 120px;
+    height: 120px;
     border: 2px dashed rgb(190, 190, 190);
-    border-radius: 100px;
+    border-radius: 50%;
 }
 
 #foto-perfil {
@@ -78,20 +82,19 @@
     font-size: 2rem;
 }
 
-
 .inputs {
     width: 90%;
-    height: 55%;
     display: flex;
     flex-direction: column;
+    gap: 15px;
+    flex: 1;
 }
 
-.nome {
-    width: 100%;
-    height: 20%;
+.nome,
+.data,
+.prof {
     display: flex;
     flex-direction: column;
-    justify-content: center;
     gap: 5px;
 }
 
@@ -99,10 +102,9 @@
 .data input,
 .prof input {
     width: 100%;
-    height: 70%;
+    padding: 12px;
     border: 1px solid rgb(190, 190, 190);
     border-radius: 5px;
-    padding: 10px;
 }
 
 input:focus {
@@ -118,79 +120,76 @@ input:focus {
     border: 2px dashed red !important;
 }
 
-
-
-.data {
-    width: 100%;
-    height: 20%;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 5px;
-}
-
-.prof {
-    width: 100%;
-    height: 20%;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 5px;
-}
-
 .button {
     width: 100%;
-    height: 20%;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
 }
 
 .button button {
     width: 100%;
-    height: 70%;
+    padding: 12px;
     border-radius: 5px;
     background-color: rgb(32, 131, 245);
     color: white;
+    cursor: pointer;
 }
 
 .footer {
     width: 100%;
-    height: 20%;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 5px;
+    margin-top: 10px;
 }
 
 .footer button {
-    width: 30%;
-    height: 45%;
+    width: 120px;
+    height: 40px;
     background-color: rgb(192, 191, 191);
     border-radius: 3px;
+    cursor: pointer;
 }
 
 .foto-vazia {
     width: 100%;
     height: 100%;
-    border-radius: 100px;
+    border-radius: 50%;
     object-fit: cover;
     display: none;
 }
 
 #lista-perfis {
     display: flex;
+    flex-wrap: wrap;
     gap: 20px;
+    justify-content: center;
 }
 
-.modelo{
-    display: none;
-    height: 60%;
-    width: 22vw;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    box-shadow: 1px 2px 15px 2px rgb(175, 175, 175);
-    border-radius: 10px;
-    padding: 15px;
+/* Tablet */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .tela,
+    .modelo {
+        max-width: 90%;
+    }
+}
+
+/* Celular */
+@media (max-width: 480px) {
+    #header p {
+        font-size: 1.2rem;
+    }
+
+    .img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .click_img {
+        font-size: 1.5rem;
+    }
+
+    .footer button {
+        width: 100%;
+    }
 }
